@@ -1,0 +1,443 @@
+﻿OrderID,CustomerName,City,Category,Amount,OrderDate,Email
+ORD5361,Diya Sharma,HYDERABAD, Electronics,3386.12,2025-03-15,diya.sharma56@example.com
+ORD5291,Kabir Patel,Mumbai, Sports,843.08,2025-03-27,kabir.patel76@example.com
+ORD5192,Priya Gupta,CHENNAI,books,1460.31,"Apr 23, 2025",priya.gupta24@example.com
+ORD5051,Sai Menon,KOLKATA, Fashion,3041.56,"Feb 14, 2025",sai.menon70@example.com
+ORD5187,Diya Menon,bengaluru,fashion,2550.92,11/03/2025,diya.menon72@example.com
+ORD5302,Sai Patel,KOLKATA, Sports,3419.67,"Jun 09, 2025",sai.patel79@example.com
+ORD5298,Ananya Sharma,  Chennai  , Sports,3762.88,04/02/2025,ananya.sharma45@example.com
+ORD5241,Priya Singh,pune,fashion,2466.13,2025-01-04,priya.singh85@example.com
+ORD5183,Meera Gupta,Chennai,fashion,2870.4,25/06/2025,meera.gupta24@example.com
+ORD5402,Rohan Sharma,Pune,electronics,3085.78,"Feb 24, 2025",rohan.sharma15@example.com
+ORD5359,Priya Singh,Kolkata,Books,28748.35231130936,"Mar 13, 2025",priya.singh62@example.com
+ORD5358,Diya Nair,CHENNAI,sports,2064.01,"May 30, 2025",diya.nair3@example.com
+ORD5398,Anika Verma,CHENNAI,fashion,2255.59,2025-02-28,anika.verma53@example.com
+ORD5152,Kavya Menon,Jaipur,Books,150.0,09/06/2025,kavya.menon52@example.com
+ORD5169,Kavya Patel,Delhi,Fashion,2836.81,17/07/2025,kavya.patel40@example.com
+ORD5133,Meera Rao,  Chennai  ,fashion,1985.0,"May 13, 2025",meera.rao49@example.com
+ORD5300,Priya Singh,Jaipur,books,2675.35,13/05/2025,
+ORD5371,Vivaan Iyer,  Hyderabad  ,fashion,3078.75,2025-04-17,vivaan.iyer97@example.com
+ORD5035,Vivaan Singh,delhi, Books,1992.95,21/02/2025,vivaan.singh84@example.com
+ORD5222,Arjun Rao,,Fashion,1187.39,2025-06-16,arjun.rao76@example.com
+ORD5262,Meera Reddy,HYDERABAD,sports,2068.24,28/02/2025,meera.reddy29@example.com
+ORD5313,Riya Rao,Pune, Books,3363.02,03/01/2025,riya.rao6@example.com
+ORD5285,Ananya Patel,  Jaipur  , Sports,2324.45,17/06/2025,ananya.patel1@example.com
+ORD5124,Priya Rao,  Chennai  , Sports,3259.89,2025-02-12,priya.rao33@example.com
+ORD5076,Kavya Nair,  Hyderabad  , Books,3178.13,31/01/2025,kavya.nair62@example.com
+ORD5284,Neha Rao,  Mumbai  , Home & Kitchen,2881.57,2025-02-04,neha.rao91@example.com
+ORD5367,Arjun Sharma,  Mumbai  , Sports,2830.58,2025-05-27,arjun.sharma15@example.com
+ORD5311,Aditya Iyer,CHENNAI,Sports,2241.88,"May 12, 2025",aditya.iyer91@example.com
+ORD5044,Kavya Singh,  Jaipur  ,electronics,2634.92,"Feb 13, 2025",kavya.singh73@example.com
+ORD5186,Riya Verma,pune, Fashion,2179.57,"Jul 12, 2025",riya.verma5@example.com
+ORD5243,Vivaan Sharma,Hyderabad,Fashion,2555.92,"Mar 11, 2025",vivaan.sharma15@example.com
+ORD5375,Vivaan Gupta,,books,2651.54,19/07/2025,vivaan.gupta30@example.com
+ORD5224,Diya Verma,  Chennai  ,Sports,2000.09,2025-07-09,diya.verma35@example.com
+ORD5022,Diya Nair,JAIPUR, Sports,1917.62,16/02/2025,diya.nair12@example.com
+ORD5128,Meera Patel,bengaluru,,1878.63,2025-04-11,meera.patel90@example.com
+ORD5338,Meera Singh,  Jaipur  , Electronics,3005.36,19/02/2025,
+ORD5250,Priya Menon,BENGALURU,fashion,3627.41,"Jun 22, 2025",priya.menon74@example.com
+ORD5307,Anika Iyer,  Jaipur  , Electronics,2590.49,2025-06-02,
+ORD5117,Diya Reddy,jaipur,fashion,2330.62,"May 07, 2025",diya.reddy64@example.com
+ORD5264,Diya Nair,DELHI,Fashion,3058.25,2025-02-26,diya.nair47@example.com
+ORD5420,Neha Patel,  Pune  ,electronics,2208.97,"Jan 24, 2025",neha.patel73@example.com
+ORD5053,Riya Sharma,bengaluru, Sports,2633.78,"Apr 30, 2025",riya.sharma51@example.com
+ORD5408,Rohan Rao,BENGALURU,Sports,2285.25,"May 31, 2025",rohan.rao55@example.com
+ORD5118,Sai Iyer,Hyderabad,fashion,2924.82,2025-03-25,
+ORD5345,Kabir Verma,Chennai, Books,3241.31,2025-03-20,
+ORD5411,Arjun Rao,  Kolkata  ,Home & Kitchen,315.4,"Apr 26, 2025",arjun.rao55@example.com
+ORD5391,Arjun Reddy,Kolkata,Home & Kitchen,2971.78,11/07/2025,arjun.reddy80@example.com
+ORD5100,Vivaan Singh,MUMBAI, Books,2807.44,"Feb 01, 2025",vivaan.singh91@example.com
+ORD5072,Kabir Sharma,Hyderabad,Home & Kitchen,2730.99,2025-01-27,kabir.sharma69@example.com
+ORD5410,Anika Gupta,hyderabad, Home & Kitchen,3818.1,"Jul 04, 2025",anika.gupta36@example.com
+ORD5337,Sai Nair,  Chennai  ,Sports,1386.91,20/06/2025,sai.nair26@example.com
+ORD5171,Ishaan Sharma,bengaluru, Electronics,1510.21,"Jan 07, 2025",
+ORD5123,Neha Iyer,chennai,Books,3505.59,"May 09, 2025",neha.iyer13@example.com
+ORD5231,Vivaan Reddy,HYDERABAD,Books,1293.26,11/04/2025,vivaan.reddy35@example.com
+ORD5245,Ananya Rao,pune, Sports,2350.21,"Mar 28, 2025",ananya.rao7@example.com
+ORD5288,Vivaan Singh,  Mumbai  , Books,2807.13,"Mar 24, 2025",vivaan.singh75@example.com
+ORD5091,Meera Singh,DELHI, Electronics,1835.05,2025-03-01,meera.singh81@example.com
+ORD5048,Anika Nair,kolkata,Home & Kitchen,3223.3,2025-01-24,anika.nair86@example.com
+ORD5010,Neha Sharma,Bengaluru,Sports,2861.54,2025-01-11,neha.sharma83@example.com
+ORD5109,Aditya Gupta,  Bengaluru  ,Sports,3897.71,2025-02-11,
+ORD5227,Diya Singh,Chennai,books,3126.82,"Mar 19, 2025",diya.singh90@example.com
+ORD5177,Meera Sharma,BENGALURU,home & kitchen,2345.06,2025-07-16,meera.sharma85@example.com
+ORD5067,Diya Sharma,Delhi,,4156.27,2025-05-10,diya.sharma65@example.com
+ORD5320,Arjun Gupta,BENGALURU,Books,2277.57,2025-03-24,arjun.gupta43@example.com
+ORD5054,Kabir Reddy,Kolkata,Sports,2801.78,06/04/2025,kabir.reddy39@example.com
+ORD5162,Anika Sharma,kolkata,fashion,2579.81,2025-06-24,
+ORD5377,Diya Singh,  Jaipur  ,Electronics,2548.9,07/04/2025,diya.singh52@example.com
+ORD5153,Anika Menon,HYDERABAD,home & kitchen,3295.27,"Mar 29, 2025",anika.menon77@example.com
+ORD5296,Rohan Gupta,MUMBAI, Books,1977.14,2025-04-29,rohan.gupta37@example.com
+ORD5360,Vivaan Menon,Chennai,Home & Kitchen,3012.49,"May 21, 2025",vivaan.menon95@example.com
+ORD5050,Rohan Sharma,CHENNAI,fashion,2485.44,2025-05-19,rohan.sharma45@example.com
+ORD5281,Kavya Patel,, Sports,2510.22,2025-03-17,kavya.patel70@example.com
+ORD5130,Anika Reddy,Delhi, Home & Kitchen,4672.25,"Jun 26, 2025",anika.reddy80@example.com
+ORD5396,Ananya Sharma,CHENNAI,Books,2854.75,"Mar 11, 2025",ananya.sharma41@example.com
+ORD5202,Aarav Patel,DELHI, Books,2342.39,2025-02-20,aarav.patel90@example.com
+ORD5213,Kabir Singh,delhi,Electronics,2246.26,"Jan 06, 2025",kabir.singh15@example.com
+ORD5063,Rohan Menon,Delhi,Sports,2463.73,2025-01-03,rohan.menon96@example.com
+ORD5140,Meera Nair,PUNE, Electronics,2709.78,"Jun 25, 2025",meera.nair54@example.com
+ORD5158,Arjun Menon,Bengaluru,Electronics,2370.28,"May 27, 2025",arjun.menon95@example.com
+ORD5156,Ishaan Reddy,BENGALURU,Books,2547.76,"Apr 06, 2025",ishaan.reddy52@example.com
+ORD5141,Vivaan Nair,Jaipur, Sports,3950.85,2025-03-16,vivaan.nair27@example.com
+ORD5099,Anika Gupta,  Delhi  ,electronics,2477.97,2025-06-13,anika.gupta67@example.com
+ORD5274,Ishaan Rao,chennai,books,4104.8,16/01/2025,ishaan.rao69@example.com
+ORD5019,Aditya Verma,,Home & Kitchen,2777.09,"Feb 03, 2025",aditya.verma53@example.com
+ORD5310,Arjun Rao,  Chennai  ,Books,1735.53,2025-03-10,arjun.rao77@example.com
+ORD5322,Kavya Reddy,CHENNAI, Home & Kitchen,2751.99,2025-03-01,kavya.reddy27@example.com
+ORD5349,Ananya Rao,Chennai,Home & Kitchen,2557.25,"Mar 07, 2025",
+ORD5102,Aditya Verma,CHENNAI,Books,2538.72,2025-07-11,aditya.verma90@example.com
+ORD5355,Riya Patel,Kolkata,fashion,1857.59,"Jun 12, 2025",riya.patel36@example.com
+ORD5332,Meera Iyer,bengaluru,Books,2098.82,18/07/2025,meera.iyer34@example.com
+ORD5001,Aditya Verma,hyderabad, Home & Kitchen,2040.72,2025-04-08,aditya.verma40@example.com
+ORD5061,Riya Reddy,PUNE, Sports,4874.74,"Jun 21, 2025",riya.reddy75@example.com
+ORD5301,Arjun Singh,jaipur,Sports,654.11,2025-06-14,arjun.singh94@example.com
+ORD5352,Anika Sharma,bengaluru,fashion,3519.75,"Jan 03, 2025",anika.sharma63@example.com
+ORD5034,Ananya Verma,  Delhi  ,books,1304.22,"May 19, 2025",ananya.verma55@example.com
+ORD5294,Kavya Verma,Mumbai,books,2881.77,"May 22, 2025",kavya.verma95@example.com
+ORD5139,Kabir Gupta,  Chennai  ,Books,2845.4,"May 07, 2025",kabir.gupta84@example.com
+ORD5292,Vivaan Verma,Bengaluru,Books,2027.35,"Jan 12, 2025",vivaan.verma40@example.com
+ORD5354,Anika Singh,JAIPUR,Books,2493.4,"Jan 18, 2025",anika.singh24@example.com
+ORD5329,Kabir Verma,  Bengaluru  ,home & kitchen,2999.91,2025-04-12,kabir.verma50@example.com
+ORD5151,Diya Patel,jaipur, Home & Kitchen,2736.41,2025-01-18,diya.patel66@example.com
+ORD5067,Diya Sharma,Delhi,,4156.27,2025-05-10,diya.sharma65@example.com
+ORD5228,Diya Gupta,jaipur,Home & Kitchen,1690.32,2025-02-18,diya.gupta92@example.com
+ORD5330,Diya Nair,HYDERABAD,,2791.94,2025-02-04,diya.nair93@example.com
+ORD5056,Diya Iyer,  Chennai  ,home & kitchen,2298.54,14/03/2025,diya.iyer16@example.com
+ORD5150,Sai Patel,pune, Electronics,1307.7,2025-03-13,sai.patel9@example.com
+ORD5185,Riya Gupta,  Delhi  , Electronics,2569.66,20/01/2025,riya.gupta85@example.com
+ORD5350,Meera Sharma,KOLKATA,Books,2816.48,2025-02-17,meera.sharma8@example.com
+ORD5340,Diya Reddy,jaipur,electronics,2311.91,25/04/2025,diya.reddy89@example.com
+ORD5273,Riya Verma,bengaluru,Electronics,1858.62,2025-06-30,riya.verma43@example.com
+ORD5142,Arjun Iyer,pune,Home & Kitchen,1975.01,06/05/2025,arjun.iyer34@example.com
+ORD5237,Neha Rao,PUNE,electronics,2873.12,2025-03-05,neha.rao43@example.com
+ORD5108,Vivaan Verma,Mumbai, Fashion,1462.21,"Mar 11, 2025",vivaan.verma17@example.com
+ORD5049,Sai Menon,  Mumbai  ,Electronics,3636.14,2025-03-07,sai.menon54@example.com
+ORD5323,Sai Gupta,  Hyderabad  ,Electronics,2225.38,19/03/2025,sai.gupta12@example.com
+ORD5239,Neha Sharma,DELHI, Home & Kitchen,2396.29,09/02/2025,neha.sharma77@example.com
+ORD5043,Kavya Singh,Bengaluru,books,3243.04,12/02/2025,kavya.singh81@example.com
+ORD5116,Neha Sharma,  Pune  ,Sports,2334.68,20/05/2025,neha.sharma60@example.com
+ORD5027,Meera Singh,Pune,Books,2726.45,"Jan 16, 2025",meera.singh35@example.com
+ORD5154,Sai Iyer,bengaluru, Electronics,1921.6,2025-05-10,sai.iyer12@example.com
+ORD5057,Arjun Sharma,  Kolkata  , Sports,5761.21,05/01/2025,arjun.sharma72@example.com
+ORD5385,Riya Sharma,Kolkata,Home & Kitchen,2327.22,2025-07-11,riya.sharma11@example.com
+ORD5335,Priya Nair,,Electronics,3419.43,2025-03-29,priya.nair78@example.com
+ORD5089,Diya Sharma,PUNE,Fashion,2583.95,"Feb 10, 2025",diya.sharma17@example.com
+ORD5282,Kavya Nair,  Jaipur  ,books,2737.76,2025-03-12,kavya.nair45@example.com
+ORD5252,Ananya Rao,Delhi, Books,1921.08,03/07/2025,ananya.rao86@example.com
+ORD5406,Aditya Gupta,CHENNAI,Home & Kitchen,2659.76,21/05/2025,aditya.gupta98@example.com
+ORD5202,Aarav Patel,DELHI, Books,2342.39,2025-02-20,aarav.patel90@example.com
+ORD5013,Aditya Nair,Hyderabad,sports,2030.35,2025-04-16,aditya.nair67@example.com
+ORD5369,Meera Reddy,  Chennai  ,sports,2644.88,"May 30, 2025",meera.reddy66@example.com
+ORD5247,Sai Iyer,kolkata,fashion,3184.83,27/01/2025,sai.iyer46@example.com
+ORD5077,Ishaan Verma,Mumbai, Books,3642.76,2025-07-14,ishaan.verma68@example.com
+ORD5090,Neha Sharma,,books,2404.83,"Feb 18, 2025",neha.sharma67@example.com
+ORD5403,Anika Singh,kolkata, Electronics,2944.34,2025-04-15,anika.singh12@example.com
+ORD5260,Vivaan Verma,Pune, Books,2796.23,2025-01-11,vivaan.verma3@example.com
+ORD5025,Kabir Nair,Chennai,Home & Kitchen,2988.11,2025-06-15,kabir.nair72@example.com
+ORD5248,Ananya Sharma,Kolkata,Sports,2026.76,"Jun 04, 2025",
+ORD5276,Ananya Rao,Bengaluru, Electronics,4035.61,09/06/2025,ananya.rao38@example.com
+ORD5328,Meera Iyer,KOLKATA, Books,2682.87,"Apr 09, 2025",meera.iyer21@example.com
+ORD5210,Anika Gupta,PUNE,,3781.91,2025-07-19,anika.gupta85@example.com
+ORD5007,Neha Rao,mumbai,fashion,2990.2,2025-01-16,neha.rao56@example.com
+ORD5011,Vivaan Nair,jaipur,books,909.05,2025-06-04,vivaan.nair49@example.com
+ORD5254,Priya Gupta,Delhi, Home & Kitchen,1392.48,2025-06-08,priya.gupta32@example.com
+ORD5348,Sai Menon,delhi,Sports,2895.68,"Jan 05, 2025",sai.menon66@example.com
+ORD5082,Sai Verma,  Chennai  , Home & Kitchen,1135.28,"May 07, 2025",sai.verma3@example.com
+ORD5368,Aarav Rao,  Pune  ,Home & Kitchen,2388.31,04/01/2025,aarav.rao76@example.com
+ORD5238,Meera Gupta,  Chennai  ,Electronics,1695.2,2025-06-08,meera.gupta95@example.com
+ORD5287,Ananya Iyer,Jaipur,home & kitchen,1575.41,"Apr 11, 2025",ananya.iyer63@example.com
+ORD5382,Riya Sharma,,Sports,3176.99,2025-01-29,riya.sharma25@example.com
+ORD5364,Neha Reddy,HYDERABAD,Fashion,3200.77,"Jan 14, 2025",neha.reddy52@example.com
+ORD5308,Kavya Reddy,  Mumbai  ,Home & Kitchen,2680.1,2025-01-02,kavya.reddy50@example.com
+ORD5353,Kavya Rao,pune,Home & Kitchen,2308.79,"May 03, 2025",kavya.rao45@example.com
+ORD5235,Ananya Gupta,hyderabad,Fashion,1803.09,2025-05-19,ananya.gupta37@example.com
+ORD5084,Neha Singh,kolkata,books,2173.07,2025-02-01,neha.singh23@example.com
+ORD5093,Riya Menon,jaipur,,2718.98,04/01/2025,riya.menon44@example.com
+ORD5046,Kabir Verma,  Mumbai  , Books,2182.6,"Jul 05, 2025",kabir.verma74@example.com
+ORD5280,Aarav Rao,  Bengaluru  ,Sports,3220.32,07/05/2025,aarav.rao25@example.com
+ORD5047,Arjun Reddy,JAIPUR,,3346.84,12/01/2025,arjun.reddy24@example.com
+ORD5263,Diya Gupta,Delhi,fashion,2907.07,"Jun 26, 2025",diya.gupta20@example.com
+ORD5214,Ananya Rao,Pune, Books,2519.45,"May 23, 2025",ananya.rao1@example.com
+ORD5016,Priya Menon,Bengaluru,Fashion,2227.73,2025-05-30,priya.menon7@example.com
+ORD5394,Vivaan Verma,Bengaluru,books,,04/01/2025,vivaan.verma59@example.com
+ORD5059,Meera Verma,mumbai, Electronics,1865.68,"Apr 19, 2025",meera.verma20@example.com
+ORD5016,Priya Menon,Bengaluru,Fashion,2227.73,2025-05-30,priya.menon7@example.com
+ORD5312,Kabir Sharma,, Sports,2311.92,"Feb 27, 2025",kabir.sharma97@example.com
+ORD5060,Priya Patel,delhi,Home & Kitchen,2459.89,2025-01-01,priya.patel32@example.com
+ORD5393,Vivaan Sharma,hyderabad,Books,2035.14,2025-05-18,vivaan.sharma67@example.com
+ORD5040,Vivaan Rao,BENGALURU, Books,1518.41,2025-01-09,vivaan.rao53@example.com
+ORD5062,Priya Singh,chennai,home & kitchen,2344.06,"Feb 13, 2025",priya.singh74@example.com
+ORD5351,Kavya Patel,mumbai,home & kitchen,840.08,2025-07-11,kavya.patel2@example.com
+ORD5026,Anika Menon,chennai,Electronics,1841.6,03/04/2025,anika.menon79@example.com
+ORD5249,Diya Reddy,Kolkata,electronics,2208.75,17/04/2025,diya.reddy31@example.com
+ORD5085,Ananya Reddy,,electronics,2327.01,"Mar 07, 2025",ananya.reddy36@example.com
+ORD5062,Priya Singh,chennai,home & kitchen,2344.06,"Feb 13, 2025",priya.singh74@example.com
+ORD5052,Diya Nair,  Mumbai  ,electronics,2649.01,29/04/2025,diya.nair13@example.com
+ORD5158,Arjun Menon,Bengaluru,Electronics,2370.28,"May 27, 2025",arjun.menon95@example.com
+ORD5225,Aarav Menon,  Hyderabad  , Sports,1140.34,2025-05-31,aarav.menon12@example.com
+ORD5297,Anika Gupta,JAIPUR, Sports,2563.62,"Jan 04, 2025",anika.gupta42@example.com
+ORD5012,Aarav Sharma,HYDERABAD, Home & Kitchen,2808.57,"Jan 26, 2025",aarav.sharma7@example.com
+ORD5018,Arjun Menon,Chennai, Sports,2767.42,05/07/2025,arjun.menon62@example.com
+ORD5068,Rohan Reddy,PUNE,Fashion,3366.3,"Mar 17, 2025",
+ORD5231,Vivaan Reddy,HYDERABAD,Books,1293.26,11/04/2025,vivaan.reddy35@example.com
+ORD5344,Diya Iyer,  Mumbai  ,Home & Kitchen,2247.21,2025-05-01,diya.iyer58@example.com
+ORD5097,Aditya Patel,Hyderabad,fashion,1260.21,04/05/2025,aditya.patel45@example.com
+ORD5069,Meera Sharma,DELHI,Electronics,2099.59,2025-02-18,meera.sharma24@example.com
+ORD5107,Kabir Singh,chennai,books,3647.23,09/01/2025,kabir.singh52@example.com
+ORD5005,Rohan Nair,hyderabad,,1767.35,2025-05-25,rohan.nair59@example.com
+ORD5372,Vivaan Patel,CHENNAI,home & kitchen,1118.1,2025-06-06,vivaan.patel19@example.com
+ORD5103,Kabir Menon,  Pune  ,electronics,28394.71338347116,22/05/2025,kabir.menon63@example.com
+ORD5199,Vivaan Gupta,CHENNAI,,2704.64,2025-06-17,vivaan.gupta17@example.com
+ORD5219,Ananya Singh,Chennai,,3225.14,2025-02-15,ananya.singh40@example.com
+ORD5196,Vivaan Singh,DELHI,Books,2413.83,"Jan 04, 2025",vivaan.singh39@example.com
+ORD5413,Aarav Menon,jaipur,Fashion,2203.5,2025-03-12,aarav.menon70@example.com
+ORD5414,Ananya Gupta,,Books,2444.36,"Apr 18, 2025",ananya.gupta78@example.com
+ORD5220,Aarav Sharma,Pune,electronics,150.0,"May 18, 2025",aarav.sharma14@example.com
+ORD5017,Kavya Gupta,KOLKATA,Electronics,899.7,27/02/2025,kavya.gupta8@example.com
+ORD5135,Riya Sharma,CHENNAI,fashion,2564.7,29/04/2025,riya.sharma13@example.com
+ORD5094,Sai Rao,Chennai,Electronics,1829.23,08/05/2025,sai.rao66@example.com
+ORD5160,Aarav Gupta,mumbai,Books,2717.08,"Jul 13, 2025",aarav.gupta14@example.com
+ORD5270,Arjun Menon,Chennai, Sports,2716.91,"Apr 30, 2025",arjun.menon15@example.com
+ORD5251,Aarav Iyer,kolkata,home & kitchen,3536.45,2025-01-13,aarav.iyer48@example.com
+ORD5002,Kabir Nair,,Electronics,837.41,"Jul 09, 2025",kabir.nair37@example.com
+ORD5038,Ananya Iyer,Hyderabad,Electronics,2920.82,2025-05-04,ananya.iyer52@example.com
+ORD5120,Aditya Singh,Pune,Electronics,2775.99,2025-04-19,aditya.singh35@example.com
+ORD5125,Vivaan Verma,PUNE, Sports,,2025-07-19,vivaan.verma27@example.com
+ORD5164,Aditya Menon,  Chennai  , Electronics,2720.14,2025-02-11,aditya.menon58@example.com
+ORD5260,Vivaan Verma,Pune, Books,2796.23,2025-01-11,vivaan.verma3@example.com
+ORD5200,Anika Singh,hyderabad,books,1860.14,16/05/2025,anika.singh47@example.com
+ORD5112,Rohan Patel,  Delhi  , Home & Kitchen,1388.38,2025-06-24,rohan.patel20@example.com
+ORD5344,Diya Iyer,  Mumbai  ,Home & Kitchen,2247.21,2025-05-01,diya.iyer58@example.com
+ORD5167,Kavya Reddy,BENGALURU, Electronics,3920.26,19/07/2025,kavya.reddy53@example.com
+ORD5279,Priya Nair,HYDERABAD,Fashion,2815.33,08/06/2025,priya.nair34@example.com
+ORD5003,Aditya Nair,  Bengaluru  ,books,2158.81,"Mar 11, 2025",aditya.nair25@example.com
+ORD5096,Ananya Verma,kolkata,fashion,1044.11,"May 05, 2025",ananya.verma70@example.com
+ORD5132,Sai Iyer,JAIPUR,fashion,1812.86,03/06/2025,sai.iyer53@example.com
+ORD5024,Aditya Iyer,Mumbai,fashion,575.6,2025-07-02,aditya.iyer9@example.com
+ORD5004,Arjun Gupta,Pune,Books,1716.69,2025-04-20,arjun.gupta21@example.com
+ORD5380,Kavya Menon,  Jaipur  , Sports,1522.51,2025-06-13,kavya.menon7@example.com
+ORD5223,Aarav Gupta,pune,Home & Kitchen,1459.85,"May 25, 2025",aarav.gupta85@example.com
+ORD5293,Riya Reddy,  Mumbai  ,,3815.45,"Jan 27, 2025",riya.reddy83@example.com
+ORD5349,Ananya Rao,Chennai,Home & Kitchen,2557.25,"Mar 07, 2025",
+ORD5029,Arjun Patel,JAIPUR, Sports,4148.3,"Jul 05, 2025",arjun.patel37@example.com
+ORD5212,Kabir Reddy,  Delhi  ,fashion,,2025-01-28,kabir.reddy3@example.com
+ORD5318,Aditya Menon,BENGALURU,sports,1628.46,2025-04-01,aditya.menon29@example.com
+ORD5242,Ishaan Sharma,KOLKATA,Home & Kitchen,2390.7,"Jan 24, 2025",ishaan.sharma45@example.com
+ORD5134,Meera Patel,mumbai,Home & Kitchen,1222.55,2025-03-20,meera.patel12@example.com
+ORD5286,Diya Gupta,  Pune  ,Electronics,1895.29,30/03/2025,diya.gupta22@example.com
+ORD5314,Neha Gupta,Chennai, Electronics,3601.65,"Jun 09, 2025",neha.gupta87@example.com
+ORD5289,Meera Sharma,PUNE,Books,2853.1,20/06/2025,meera.sharma54@example.com
+ORD5143,Riya Patel,MUMBAI, Books,3726.48,2025-05-11,riya.patel18@example.com
+ORD5417,Kavya Gupta,HYDERABAD,Fashion,3565.14,"Feb 16, 2025",kavya.gupta45@example.com
+ORD5303,Ananya Gupta,  Hyderabad  ,Home & Kitchen,2379.93,2025-01-18,ananya.gupta22@example.com
+ORD5157,Aarav Menon,Chennai,Books,2826.72,"Mar 03, 2025",aarav.menon41@example.com
+ORD5278,Ananya Singh,Hyderabad,,2047.79,"May 13, 2025",
+ORD5415,Diya Gupta,delhi,Books,3808.54,"Apr 12, 2025",diya.gupta24@example.com
+ORD5395,Kavya Iyer,Delhi,,2086.88,25/06/2025,kavya.iyer48@example.com
+ORD5146,Neha Singh,DELHI,sports,1370.04,"Feb 14, 2025",neha.singh35@example.com
+ORD5230,Vivaan Menon,Mumbai,home & kitchen,3295.49,27/04/2025,vivaan.menon13@example.com
+ORD5306,Priya Sharma,bengaluru,fashion,3816.56,2025-01-14,
+ORD5376,Aditya Gupta,  Chennai  , Fashion,2639.87,"Apr 14, 2025",aditya.gupta12@example.com
+ORD5086,Priya Singh,CHENNAI, Home & Kitchen,3148.18,29/05/2025,priya.singh38@example.com
+ORD5155,Neha Patel,kolkata,electronics,2944.58,11/05/2025,neha.patel59@example.com
+ORD5175,Neha Verma,  Pune  ,Electronics,3593.85,"Jun 05, 2025",neha.verma23@example.com
+ORD5305,Sai Verma,,fashion,1568.06,"Mar 16, 2025",sai.verma92@example.com
+ORD5117,Diya Reddy,jaipur,fashion,2330.62,"May 07, 2025",diya.reddy64@example.com
+ORD5182,Aarav Singh,Jaipur, Home & Kitchen,1261.19,"Apr 16, 2025",aarav.singh23@example.com
+ORD5080,Rohan Menon,Mumbai,books,4446.79,2025-03-04,rohan.menon59@example.com
+ORD5198,Arjun Verma,Pune, Electronics,3192.27,2025-05-11,arjun.verma22@example.com
+ORD5075,Diya Menon,chennai,Sports,1824.72,29/03/2025,diya.menon5@example.com
+ORD5041,Kabir Verma,hyderabad,electronics,3128.25,27/06/2025,kabir.verma13@example.com
+ORD5384,Ananya Sharma,CHENNAI, Home & Kitchen,2334.91,2025-04-03,ananya.sharma81@example.com
+ORD5399,Vivaan Rao,PUNE, Fashion,3814.46,27/05/2025,
+ORD5127,Ananya Gupta,bengaluru, Sports,1475.65,12/04/2025,ananya.gupta29@example.com
+ORD5163,Ananya Sharma,JAIPUR, Sports,,05/01/2025,ananya.sharma9@example.com
+ORD5154,Sai Iyer,bengaluru, Electronics,1921.6,2025-05-10,sai.iyer12@example.com
+ORD5129,Priya Patel,chennai,electronics,2811.41,"Jun 25, 2025",priya.patel81@example.com
+ORD5346,Ishaan Reddy,Mumbai,home & kitchen,3534.77,"May 13, 2025",ishaan.reddy44@example.com
+ORD5021,Riya Reddy,HYDERABAD,Sports,2556.26,2025-02-12,riya.reddy1@example.com
+ORD5321,Riya Nair,  Hyderabad  ,Fashion,3551.33,"May 14, 2025",riya.nair62@example.com
+ORD5283,Neha Verma,Delhi,Books,3242.45,04/05/2025,neha.verma84@example.com
+ORD5341,Neha Nair,Bengaluru, Sports,2472.52,"Jul 14, 2025",neha.nair69@example.com
+ORD5098,Neha Verma,Chennai, Fashion,1796.05,"Jan 22, 2025",neha.verma48@example.com
+ORD5317,Sai Singh,JAIPUR, Electronics,3604.91,"Feb 13, 2025",sai.singh91@example.com
+ORD5419,Sai Verma,PUNE, Electronics,5331.99,24/06/2025,
+ORD5253,Ishaan Verma,  Kolkata  ,,987.56,27/06/2025,ishaan.verma53@example.com
+ORD5070,Arjun Nair,Kolkata,fashion,3183.28,17/03/2025,arjun.nair78@example.com
+ORD5088,Priya Nair,pune,Fashion,3719.3,2025-03-07,priya.nair2@example.com
+ORD5115,Ananya Verma,MUMBAI, Fashion,1239.51,"Jan 04, 2025",
+ORD5319,Ishaan Menon,HYDERABAD,electronics,2135.47,"Jun 19, 2025",ishaan.menon57@example.com
+ORD5379,Kabir Nair,hyderabad,electronics,20211.91072080349,14/03/2025,kabir.nair93@example.com
+ORD5336,Sai Verma,  Jaipur  ,fashion,2290.01,04/04/2025,sai.verma42@example.com
+ORD5197,Kabir Sharma,chennai, Books,,06/01/2025,kabir.sharma39@example.com
+ORD5168,Arjun Nair,  Jaipur  , Fashion,2637.68,2025-03-24,arjun.nair23@example.com
+ORD5105,Riya Singh,,Books,,16/01/2025,riya.singh97@example.com
+ORD5390,Rohan Rao,  Bengaluru  , Books,718.17,14/06/2025,rohan.rao88@example.com
+ORD5263,Diya Gupta,Delhi,fashion,2907.07,"Jun 26, 2025",diya.gupta20@example.com
+ORD5078,Kavya Rao,mumbai, Sports,2600.71,"May 02, 2025",kavya.rao32@example.com
+ORD5193,Priya Singh,Hyderabad, Sports,1209.03,2025-05-31,priya.singh70@example.com
+ORD5055,Meera Reddy,PUNE,Electronics,1900.72,2025-01-04,meera.reddy77@example.com
+ORD5020,Aarav Sharma,  Mumbai  , Electronics,2328.5,"Jul 19, 2025",aarav.sharma24@example.com
+ORD5418,Kavya Patel,chennai,Sports,1987.47,2025-05-15,kavya.patel87@example.com
+ORD5179,Aditya Reddy,Pune, Fashion,3045.82,2025-02-06,aditya.reddy16@example.com
+ORD5258,Aarav Verma,jaipur,home & kitchen,2480.77,2025-03-05,aarav.verma97@example.com
+ORD5256,Sai Gupta,Jaipur,Sports,3987.44,"Feb 28, 2025",sai.gupta48@example.com
+ORD5216,Rohan Iyer,  Kolkata  , Fashion,3155.82,"Jan 29, 2025",rohan.iyer34@example.com
+ORD5366,Anika Nair,DELHI, Fashion,2795.9,"Feb 21, 2025",
+ORD5194,Arjun Nair,  Chennai  ,Electronics,3033.95,2025-04-15,arjun.nair3@example.com
+ORD5131,Aarav Nair,JAIPUR, Sports,1512.43,"Jan 26, 2025",aarav.nair21@example.com
+ORD5404,Diya Nair,Pune, Sports,4048.86,26/03/2025,diya.nair85@example.com
+ORD5101,Priya Reddy,Delhi,fashion,2632.78,2025-01-23,
+ORD5172,Aditya Menon,  Mumbai  , Sports,2323.56,25/03/2025,aditya.menon92@example.com
+ORD5383,Aditya Reddy,HYDERABAD,Sports,2596.1,01/04/2025,aditya.reddy54@example.com
+ORD5335,Priya Nair,,Electronics,3419.43,2025-03-29,priya.nair78@example.com
+ORD5402,Rohan Sharma,Pune,electronics,3085.78,"Feb 24, 2025",rohan.sharma15@example.com
+ORD5144,Meera Singh,  Chennai  ,Electronics,1832.44,2025-03-01,meera.singh59@example.com
+ORD5316,Ishaan Reddy,  Delhi  ,Books,2604.52,15/01/2025,ishaan.reddy2@example.com
+ORD5299,Kabir Verma,CHENNAI,Fashion,,"Mar 25, 2025",kabir.verma61@example.com
+ORD5203,Riya Patel,hyderabad,Books,3343.18,"Jan 05, 2025",riya.patel41@example.com
+ORD5201,Arjun Nair,  Hyderabad  ,Books,2706.63,"Jun 21, 2025",arjun.nair67@example.com
+ORD5149,Priya Reddy,CHENNAI, Sports,3356.05,09/03/2025,priya.reddy25@example.com
+ORD5269,Neha Rao,  Delhi  ,Home & Kitchen,3770.78,2025-05-18,neha.rao53@example.com
+ORD5122,Rohan Iyer,HYDERABAD,books,282.65,16/03/2025,rohan.iyer86@example.com
+ORD5137,Ishaan Sharma,PUNE,sports,2575.11,"May 31, 2025",ishaan.sharma47@example.com
+ORD5198,Arjun Verma,Pune, Electronics,3192.27,2025-05-11,arjun.verma22@example.com
+ORD5392,Rohan Rao,  Delhi  , Books,4055.25,20/03/2025,rohan.rao59@example.com
+ORD5058,Anika Iyer,Jaipur,Electronics,1464.09,2025-04-30,anika.iyer7@example.com
+ORD5195,Aditya Verma,MUMBAI, Sports,2390.96,"May 30, 2025",aditya.verma36@example.com
+ORD5271,Aarav Gupta,hyderabad,Sports,2711.62,"Jun 29, 2025",aarav.gupta57@example.com
+ORD5347,Priya Patel,  Kolkata  ,home & kitchen,3434.52,10/07/2025,priya.patel85@example.com
+ORD5064,Ishaan Rao,Bengaluru,sports,2672.9,2025-03-29,ishaan.rao75@example.com
+ORD5071,Meera Patel,CHENNAI,sports,2408.56,"Jan 08, 2025",meera.patel21@example.com
+ORD5381,Arjun Verma,Jaipur, Home & Kitchen,2560.83,2025-05-25,arjun.verma21@example.com
+ORD5272,Sai Nair,  Kolkata  ,Books,3261.97,11/01/2025,sai.nair37@example.com
+ORD5125,Vivaan Verma,PUNE, Sports,,2025-07-19,vivaan.verma27@example.com
+ORD5267,Kavya Patel,Pune,Books,4072.02,"Feb 24, 2025",kavya.patel35@example.com
+ORD5331,Meera Nair,bengaluru,electronics,2075.71,28/02/2025,meera.nair77@example.com
+ORD5334,Vivaan Rao,pune,Books,1002.33,"Mar 24, 2025",vivaan.rao17@example.com
+ORD5170,Priya Menon,pune, Electronics,2847.29,26/05/2025,priya.menon93@example.com
+ORD5037,Kavya Rao,,books,,02/01/2025,kavya.rao38@example.com
+ORD5244,Diya Gupta,Chennai,Sports,3487.18,2025-05-27,diya.gupta15@example.com
+ORD5083,Vivaan Patel,delhi,Sports,2632.11,"Mar 06, 2025",vivaan.patel77@example.com
+ORD5261,Aditya Iyer,CHENNAI,Sports,2230.42,"May 07, 2025",aditya.iyer32@example.com
+ORD5405,Sai Menon,  Mumbai  ,Electronics,,23/03/2025,sai.menon72@example.com
+ORD5023,Riya Nair,  Mumbai  ,electronics,2672.76,28/01/2025,riya.nair10@example.com
+ORD5309,Arjun Rao,Delhi,Home & Kitchen,2320.79,16/07/2025,arjun.rao38@example.com
+ORD5416,Neha Nair,Jaipur, Sports,1752.79,"Jan 05, 2025",neha.nair45@example.com
+ORD5240,Kabir Patel,  Mumbai  ,Electronics,1792.29,29/01/2025,kabir.patel76@example.com
+ORD5221,Kavya Nair,PUNE,Fashion,2184.82,"Apr 12, 2025",kavya.nair74@example.com
+ORD5014,Vivaan Patel,jaipur,Fashion,4112.06,2025-05-26,vivaan.patel84@example.com
+ORD5343,Rohan Sharma,jaipur,Books,1312.21,"Apr 30, 2025",rohan.sharma84@example.com
+ORD5161,Aditya Sharma,CHENNAI,Home & Kitchen,1916.98,05/01/2025,aditya.sharma94@example.com
+ORD5073,Sai Nair,  Jaipur  , Electronics,3940.67,18/07/2025,sai.nair34@example.com
+ORD5178,Ishaan Patel,Hyderabad,Fashion,3734.25,24/06/2025,ishaan.patel68@example.com
+ORD5277,Riya Patel,Kolkata,Books,1888.35,22/02/2025,riya.patel39@example.com
+ORD5036,Riya Iyer,  Chennai  , Books,,10/04/2025,riya.iyer11@example.com
+ORD5327,Riya Reddy,DELHI, Home & Kitchen,1755.97,"Jul 18, 2025",riya.reddy84@example.com
+ORD5208,Priya Verma,Bengaluru,Books,1566.26,"May 11, 2025",priya.verma64@example.com
+ORD5226,Neha Singh,, Sports,2884.85,"Feb 28, 2025",neha.singh91@example.com
+ORD5121,Diya Reddy,  Mumbai  , Electronics,2397.19,2025-01-09,diya.reddy94@example.com
+ORD5217,Riya Rao,  Delhi  ,fashion,2331.63,2025-03-19,riya.rao35@example.com
+ORD5030,Rohan Verma,  Hyderabad  ,Home & Kitchen,2987.71,"Apr 21, 2025",rohan.verma51@example.com
+ORD5189,Sai Gupta,,Books,3281.71,16/03/2025,
+ORD5409,Diya Menon,kolkata, Home & Kitchen,2396.96,2025-01-13,diya.menon17@example.com
+ORD5326,Rohan Singh,  Delhi  , Fashion,1040.02,"Jun 13, 2025",rohan.singh43@example.com
+ORD5181,Ananya Singh,Bengaluru,Home & Kitchen,2971.27,"Jun 22, 2025",ananya.singh28@example.com
+ORD5234,Diya Verma,  Mumbai  ,Fashion,3783.89,"Apr 07, 2025",diya.verma25@example.com
+ORD5387,Arjun Reddy,  Hyderabad  ,Books,2320.18,2025-05-07,arjun.reddy36@example.com
+ORD5166,Priya Rao,DELHI,Books,2261.54,2025-03-23,priya.rao7@example.com
+ORD5127,Ananya Gupta,bengaluru, Sports,1475.65,12/04/2025,ananya.gupta29@example.com
+ORD5074,Diya Singh,Chennai,Books,2828.1,19/06/2025,diya.singh37@example.com
+ORD5265,Ananya Menon,pune,Fashion,2109.02,04/05/2025,ananya.menon52@example.com
+ORD5065,Sai Sharma,  Delhi  ,electronics,150.0,"Feb 15, 2025",sai.sharma58@example.com
+ORD5374,Kavya Patel,Chennai,Home & Kitchen,2852.28,"Mar 02, 2025",kavya.patel34@example.com
+ORD5215,Diya Rao,  Pune  ,home & kitchen,3298.96,23/03/2025,diya.rao71@example.com
+ORD5388,Aditya Patel,  Chennai  ,sports,3397.69,"Jul 17, 2025",aditya.patel77@example.com
+ORD5339,Neha Verma,  Hyderabad  ,Sports,3569.16,2025-07-06,neha.verma58@example.com
+ORD5373,Arjun Singh,Hyderabad,electronics,3600.79,05/07/2025,arjun.singh65@example.com
+ORD5176,Diya Verma,  Hyderabad  , Sports,2546.68,18/01/2025,diya.verma28@example.com
+ORD5173,Ishaan Rao,bengaluru, Books,3181.47,2025-07-18,
+ORD5333,Vivaan Singh,HYDERABAD,Sports,2542.36,"Apr 09, 2025",vivaan.singh43@example.com
+ORD5033,Sai Singh,jaipur, Fashion,2053.92,"Apr 10, 2025",sai.singh19@example.com
+ORD5032,Aarav Gupta,  Delhi  ,Sports,,06/06/2025,
+ORD5233,Sai Nair,HYDERABAD,Fashion,3043.78,"Feb 18, 2025",sai.nair57@example.com
+ORD5236,Riya Rao,Jaipur,,586.89,20/04/2025,
+ORD5188,Priya Singh,Hyderabad,Fashion,935.77,27/01/2025,priya.singh94@example.com
+ORD5174,Kabir Sharma,kolkata,sports,2593.03,2025-05-18,kabir.sharma58@example.com
+ORD5407,Kabir Reddy,Pune,fashion,3655.11,"Jun 11, 2025",kabir.reddy52@example.com
+ORD5304,Aarav Iyer,  Mumbai  ,,1020.03,2025-02-14,aarav.iyer81@example.com
+ORD5039,Aditya Gupta,JAIPUR, Books,2802.78,2025-06-29,aditya.gupta93@example.com
+ORD5266,Anika Verma,MUMBAI,electronics,3205.92,01/05/2025,anika.verma46@example.com
+ORD5397,Vivaan Sharma,, Sports,4693.8,11/05/2025,vivaan.sharma89@example.com
+ORD5015,Neha Iyer,delhi,home & kitchen,1594.0,"Mar 15, 2025",
+ORD5095,Meera Menon,  Delhi  ,Books,2241.37,"Mar 07, 2025",meera.menon30@example.com
+ORD5017,Kavya Gupta,KOLKATA,Electronics,899.7,27/02/2025,kavya.gupta8@example.com
+ORD5342,Meera Reddy,Kolkata,Fashion,14280.720155666098,"Jan 23, 2025",meera.reddy13@example.com
+ORD5218,Sai Reddy,,Electronics,1943.04,"Apr 10, 2025",sai.reddy28@example.com
+ORD5290,Kabir Nair,  Jaipur  ,books,2515.66,"May 10, 2025",
+ORD5079,Ishaan Nair,bengaluru,Books,1416.56,09/05/2025,ishaan.nair96@example.com
+ORD5092,Neha Reddy,Kolkata, Home & Kitchen,2144.47,2025-06-07,neha.reddy33@example.com
+ORD5184,Neha Rao,  Delhi  , Sports,2824.92,"Mar 24, 2025",neha.rao26@example.com
+ORD5324,Kavya Singh,,Sports,2260.35,"May 05, 2025",kavya.singh44@example.com
+ORD5268,Diya Verma,pune,Home & Kitchen,2076.65,2025-06-19,diya.verma1@example.com
+ORD5191,Ananya Verma,hyderabad,Home & Kitchen,2022.25,2025-07-16,ananya.verma66@example.com
+ORD5108,Vivaan Verma,Mumbai, Fashion,1462.21,"Mar 11, 2025",vivaan.verma17@example.com
+ORD5110,Ishaan Patel,DELHI,Electronics,2934.15,2025-01-16,ishaan.patel22@example.com
+ORD5365,Priya Iyer,Pune,fashion,1044.64,15/07/2025,priya.iyer50@example.com
+ORD5357,Vivaan Singh,,electronics,3812.22,26/05/2025,vivaan.singh6@example.com
+ORD5136,Meera Sharma,HYDERABAD,electronics,1990.83,2025-03-19,meera.sharma42@example.com
+ORD5246,Neha Reddy,Bengaluru, Sports,3125.33,17/01/2025,neha.reddy25@example.com
+ORD5370,Ishaan Patel,  Bengaluru  , Home & Kitchen,3134.61,"May 23, 2025",ishaan.patel64@example.com
+ORD5275,Kabir Patel,Jaipur,home & kitchen,3112.39,"Mar 15, 2025",kabir.patel62@example.com
+ORD5148,Rohan Verma,jaipur,Fashion,1249.4,"Mar 07, 2025",rohan.verma41@example.com
+ORD5106,Sai Singh,pune, Electronics,2339.37,2025-01-13,
+ORD5295,Vivaan Nair,mumbai,fashion,3168.06,2025-04-29,vivaan.nair62@example.com
+ORD5325,Aditya Rao,Chennai, Sports,853.96,04/07/2025,aditya.rao14@example.com
+ORD5259,Ishaan Reddy,Jaipur, Sports,18403.38930353513,2025-01-18,ishaan.reddy42@example.com
+ORD5288,Vivaan Singh,  Mumbai  , Books,2807.13,"Mar 24, 2025",vivaan.singh75@example.com
+ORD5128,Meera Patel,bengaluru,,1878.63,2025-04-11,meera.patel90@example.com
+ORD5180,Anika Nair,MUMBAI, Sports,4439.03,"Jun 19, 2025",anika.nair2@example.com
+ORD5362,Rohan Reddy,  Kolkata  ,fashion,3533.16,2025-03-31,rohan.reddy56@example.com
+ORD5165,Priya Rao,Bengaluru,Sports,3030.99,02/06/2025,priya.rao66@example.com
+ORD5111,Priya Gupta,  Pune  , Home & Kitchen,1963.9,2025-03-22,priya.gupta45@example.com
+ORD5389,Aditya Patel,  Hyderabad  ,Electronics,3603.47,2025-04-13,aditya.patel44@example.com
+ORD5257,Kabir Gupta,kolkata,sports,3600.65,"May 13, 2025",kabir.gupta80@example.com
+ORD5315,Diya Patel,DELHI,,1662.31,2025-02-13,diya.patel96@example.com
+ORD5006,Anika Rao,Hyderabad,Electronics,2290.18,2025-04-04,anika.rao9@example.com
+ORD5145,Neha Sharma,DELHI, Sports,1215.73,2025-07-02,neha.sharma56@example.com
+ORD5104,Priya Sharma,Pune,electronics,2640.27,2025-01-04,priya.sharma59@example.com
+ORD5211,Meera Menon,  Mumbai  ,Electronics,3039.54,2025-04-14,meera.menon47@example.com
+ORD5386,Ishaan Patel,  Delhi  , Sports,4087.37,2025-03-14,ishaan.patel34@example.com
+ORD5042,Rohan Iyer,MUMBAI,books,1573.35,03/06/2025,rohan.iyer40@example.com
+ORD5363,Ishaan Singh,  Hyderabad  ,books,5057.31,04/05/2025,ishaan.singh16@example.com
+ORD5138,Rohan Rao,chennai,Fashion,1654.28,27/02/2025,rohan.rao8@example.com
+ORD5378,Ananya Reddy,Bengaluru,sports,2817.79,18/02/2025,ananya.reddy14@example.com
+ORD5255,Meera Iyer,PUNE,electronics,2149.3,2025-02-05,meera.iyer84@example.com
+ORD5147,Ishaan Reddy,pune, Electronics,1599.94,"Apr 15, 2025",ishaan.reddy51@example.com
+ORD5126,Riya Nair,MUMBAI,books,2143.46,2025-01-07,riya.nair16@example.com
+ORD5087,Priya Nair,BENGALURU,home & kitchen,3966.43,2025-06-25,priya.nair51@example.com
+ORD5031,Ananya Iyer,Mumbai,electronics,3522.02,20/01/2025,ananya.iyer74@example.com
+ORD5066,Ananya Verma,mumbai,books,2834.41,24/02/2025,ananya.verma25@example.com
+ORD5204,Aditya Sharma,,Fashion,2330.59,2025-01-30,aditya.sharma82@example.com
+ORD5206,Diya Iyer,Chennai,Books,1677.51,26/06/2025,diya.iyer70@example.com
+ORD5045,Sai Patel,HYDERABAD,sports,1722.93,"Jul 14, 2025",sai.patel6@example.com
+ORD5028,Ishaan Sharma,DELHI,fashion,3020.08,10/04/2025,ishaan.sharma60@example.com
+ORD5081,Priya Menon,CHENNAI,Sports,2339.0,24/05/2025,priya.menon80@example.com
+ORD5114,Vivaan Iyer,Mumbai,Sports,2704.69,"Apr 24, 2025",vivaan.iyer89@example.com
+ORD5400,Ananya Iyer,BENGALURU,Home & Kitchen,2871.92,06/05/2025,ananya.iyer78@example.com
+ORD5205,Kavya Verma,MUMBAI,home & kitchen,1908.21,"Mar 04, 2025",kavya.verma21@example.com
+ORD5008,Kabir Menon,  Delhi  ,electronics,3488.93,"Feb 10, 2025",kabir.menon46@example.com
+ORD5209,Vivaan Verma,BENGALURU, Fashion,150.0,11/04/2025,vivaan.verma71@example.com
+ORD5159,Vivaan Reddy,Pune,fashion,3467.79,"Jan 08, 2025",vivaan.reddy65@example.com
+ORD5113,Meera Sharma,KOLKATA, Sports,4254.42,"Jul 15, 2025",meera.sharma7@example.com
+ORD5412,Anika Sharma,HYDERABAD,fashion,1423.66,08/01/2025,anika.sharma46@example.com
+ORD5232,Kavya Patel,mumbai,home & kitchen,,"Apr 21, 2025",kavya.patel93@example.com
+ORD5229,Aarav Rao,  Chennai  ,Books,3153.35,19/07/2025,aarav.rao42@example.com
+ORD5009,Priya Menon,  Chennai  , Sports,2613.79,2025-03-03,priya.menon1@example.com
+ORD5074,Diya Singh,Chennai,Books,2828.1,19/06/2025,diya.singh37@example.com
+ORD5401,Meera Nair,delhi,Home & Kitchen,2395.45,"Jun 06, 2025",meera.nair23@example.com
+ORD5119,Rohan Rao,Bengaluru,Electronics,2407.68,"Mar 27, 2025",rohan.rao31@example.com
+ORD5190,Riya Menon,  Mumbai  ,fashion,1274.0,2025-04-26,riya.menon27@example.com
+ORD5207,Meera Singh,Bengaluru, Books,2369.31,23/04/2025,meera.singh67@example.com
+ORD5356,Diya Reddy,  Delhi  ,electronics,663.42,2025-01-25,diya.reddy35@example.com
